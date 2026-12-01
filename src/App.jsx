@@ -76,7 +76,7 @@ const filtered = useMemo(() => {
  useEffect(() => {
   (async () => {
     try {
-      const r = await fetch('/data/test-games.json');
+      const r = await fetch(`${import.meta.env.BASE_URL}data/test-games.json`);
 
       if (!r.ok) {
         throw new Error('Dataset request failed (' + r.status + ')');
